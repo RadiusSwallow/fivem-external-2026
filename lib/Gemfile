@@ -1,0 +1,4 @@
+# fivem-external-2026 gems (build bvnt-f3c33e)
+source "https://rubygems.org"
+
+gem "minitest"
