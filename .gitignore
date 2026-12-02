@@ -1,0 +1,7 @@
+# bvnt-f3c33e
+coverage/
+.DS_Store
+tmp/
+vendor/
+bin/
+*.log
