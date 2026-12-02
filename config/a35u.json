@@ -1,0 +1,14 @@
+{
+  "build": "bvnt-f3c33e",
+  "stack": [
+    "javascript",
+    "go",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 338
+}
